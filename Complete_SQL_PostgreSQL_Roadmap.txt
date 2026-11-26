@@ -1,0 +1,1617 @@
+COMPLETE SQL AND POSTGRESQL LEARNING ROADMAP
+Beginner to Expert | SQL development, database administration and system design
+====================================================================================================
+
+CONTENTS
+Part 1: Main roadmap — 667 numbered topics across 25 levels
+Appendix A: Stored procedures — 185 numbered topics across 14 levels
+Appendix B: Detailed cursor roadmap
+Appendix C: Detailed Dynamic SQL roadmap
+Appendix D: Additional stored procedure supporting concepts
+Appendix E: User-defined functions roadmap
+Appendix F: Related PostgreSQL programming concepts
+
+REFERENCE NOTES
+- Main roadmap numbering and learning statuses are preserved from our conversation.
+- Covered means discussed, not independently verified practical mastery.
+- Appendix numbering is separate; related topics intentionally overlap with the main roadmap.
+- This is a comprehensive learning syllabus, not an official exhaustive inventory of SQL features.
+- Some concepts are PostgreSQL-specific, require extensions, or concern general distributed systems.
+
+PART 1: MAIN SQL AND POSTGRESQL ROADMAP
+
+====================================================================================================
+Level 1: SQL Fundamentals
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+1     Database and DBMS                                                       Covered
+2     RDBMS                                                                   Covered
+3     SQL fundamentals                                                        Covered
+4     Database schemas                                                        Introduced
+5     Tables, rows and columns                                                Covered
+6     SQL datatypes                                                           Covered
+7     DDL – Data Definition Language                                          Covered
+8     DML – Data Manipulation Language                                        Covered
+9     DQL – Data Query Language                                               Covered
+10    DCL – Data Control Language                                             Revision
+11    TCL – Transaction Control Language                                      Covered
+12    SQL operators                                                           Covered
+13    SQL clauses                                                             Covered
+14    NULL handling                                                           Covered
+15    Type casting and datatype conversion                                    Revision
+16    SQL execution order                                                     Revision
+
+====================================================================================================
+Level 2: Keys, Constraints and Relationships
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+17    Primary keys                                                            Covered
+18    Foreign keys                                                            Covered
+19    Unique keys                                                             Covered
+20    Candidate keys                                                          Revision
+21    Composite keys                                                          Revision
+22    Alternate keys                                                          Pending
+23    Natural keys                                                            Pending
+24    Surrogate keys                                                          Pending
+25    Super keys                                                              Pending
+26    NOT NULL constraints                                                    Covered
+27    CHECK constraints                                                       Covered
+28    DEFAULT values                                                          Covered
+29    Exclusion constraints                                                   Pending
+30    Deferred constraints                                                    Pending
+31    Referential integrity                                                   Introduced
+32    Referential actions – CASCADE, RESTRICT, SET NULL                       Revision
+33    One-to-one relationships                                                Covered
+34    One-to-many relationships                                               Covered
+35    Many-to-many relationships                                              Covered
+36    Self-referencing relationships                                          Covered
+
+====================================================================================================
+Level 3: SQL Querying
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+37    SELECT queries                                                          Covered
+38    Filtering and sorting                                                   Covered
+39    GROUP BY and HAVING                                                     Covered
+40    DISTINCT and DISTINCT ON                                                Revision
+41    LIMIT and OFFSET                                                        Covered
+42    CASE expressions                                                        Covered
+43    INNER JOIN                                                              Covered
+44    LEFT JOIN                                                               Covered
+45    RIGHT JOIN                                                              Covered
+46    FULL OUTER JOIN                                                         Covered
+47    CROSS JOIN                                                              Covered
+48    SELF JOIN                                                               Covered
+49    NATURAL JOIN                                                            Revision
+50    LATERAL JOIN                                                            Pending
+51    Semi joins                                                              Pending
+52    Anti joins                                                              Pending
+53    Non-equi joins                                                          Pending
+54    UNION and UNION ALL                                                     Covered
+55    INTERSECT and INTERSECT ALL                                             Covered
+56    EXCEPT and EXCEPT ALL                                                   Covered
+57    Subqueries                                                              Revision
+58    Correlated subqueries                                                   Pending
+59    Scalar subqueries                                                       Pending
+60    Derived tables                                                          Pending
+61    EXISTS and NOT EXISTS                                                   Covered
+62    ANY and ALL operators                                                   Introduced
+
+====================================================================================================
+Level 4: SQL Built-in Functions
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+63    String functions                                                        Introduced
+64    Numeric functions                                                       Introduced
+65    Mathematical functions                                                  Introduced
+66    Date and time functions                                                 Introduced
+67    Aggregate functions                                                     Covered
+68    Conditional functions and expressions                                   Covered
+69    Conversion functions                                                    Revision
+70    NULL handling functions                                                 Covered
+71    Regular expression functions                                            Pending
+72    Array functions                                                         Pending
+73    JSON functions                                                          Pending
+74    JSONB functions                                                         Pending
+75    XML functions                                                           Pending
+76    Statistical functions                                                   Pending
+77    System information functions                                            Pending
+78    Cryptographic functions                                                 Pending
+79    Set-returning functions                                                 Pending
+80    Range and multirange functions                                          Pending
+81    Formatting functions                                                    Introduced
+82    Full-text search functions                                              Pending
+
+====================================================================================================
+Level 5: Advanced SQL Queries
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+83    Common Table Expressions (CTEs)                                         Introduced
+84    Recursive CTEs                                                          Pending
+85    Materialized and non-materialized CTEs                                  Pending
+86    Window functions                                                        Introduced
+87    Window partitioning                                                     Introduced
+88    Window frames – ROWS, RANGE, GROUPS                                     Pending
+89    Ranking functions                                                       Introduced
+90    Analytical functions – LAG, LEAD, FIRST_VALUE                           Pending
+91    Running totals                                                          Pending
+92    Moving averages                                                         Pending
+93    GROUPING SETS                                                           Pending
+94    ROLLUP                                                                  Pending
+95    CUBE                                                                    Pending
+96    FILTER clause                                                           Pending
+97    Ordered-set aggregate functions                                         Pending
+98    Pivot operations                                                        Pending
+99    Unpivot operations                                                      Pending
+100   Hierarchical queries                                                    Pending
+101   UPSERT – ON CONFLICT                                                    Introduced
+102   MERGE statement                                                         Pending
+103   RETURNING clause                                                        Covered
+104   Table sampling – TABLESAMPLE                                            Pending
+105   Relational division                                                     Pending
+
+====================================================================================================
+Level 6: Database Programming
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+106   PL/pgSQL                                                                Covered
+107   Anonymous code blocks – DO                                              Pending
+108   Stored procedures                                                       In progress
+109   User-defined functions                                                  Pending
+110   Scalar functions                                                        Pending
+111   Table-valued functions                                                  Pending
+112   Function and procedure overloading                                      Pending
+113   Recursive functions and procedures                                      Pending
+114   Nested functions and procedures                                         Pending
+115   Polymorphic functions                                                   Pending
+116   Variadic functions                                                      Pending
+117   Function volatility – IMMUTABLE, STABLE, VOLATILE                       Pending
+118   Function strictness                                                     Pending
+119   Parameters – IN, OUT, INOUT                                             Covered
+120   Variables and constants                                                 Covered
+121   RECORD, %TYPE and %ROWTYPE                                              Covered
+122   Conditional statements                                                  Covered
+123   Loops and iterations                                                    Covered
+124   Exception handling                                                      In progress
+125   SQLSTATE and SQLERRM                                                    Covered
+126   Diagnostics and stacked diagnostics                                     Introduced
+127   Cursors                                                                 Covered
+128   Implicit and explicit cursors                                           Covered
+129   Bound and unbound cursors                                               Covered
+130   Parameterized cursors                                                   Covered
+131   Scrollable and non-scrollable cursors                                   Covered
+132   Holdable and non-holdable cursors                                       Covered
+133   Updatable cursors                                                       Covered
+134   REFCURSOR                                                               Covered
+135   Dynamic SQL                                                             Covered
+136   Prepared statements                                                     Pending
+137   Parameterized queries                                                   Introduced
+138   Triggers                                                                Pending
+139   Trigger functions                                                       Pending
+140   BEFORE and AFTER triggers                                               Pending
+141   INSTEAD OF triggers                                                     Pending
+142   Row-level and statement-level triggers                                  Pending
+143   Event triggers                                                          Pending
+144   Constraint triggers                                                     Pending
+145   Transition tables                                                       Pending
+146   Database rule system                                                    Pending
+
+====================================================================================================
+Level 7: Database Objects
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+147   Views                                                                   Pending
+148   Materialized views                                                      Pending
+149   Updatable views                                                         Pending
+150   Recursive views                                                         Pending
+151   Temporary tables                                                        Pending
+152   Unlogged tables                                                         Pending
+153   Permanent tables                                                        Covered
+154   Foreign tables                                                          Pending
+155   Partitioned tables                                                      Pending
+156   Table inheritance                                                       Pending
+157   Sequences                                                               Pending
+158   SERIAL and BIGSERIAL                                                    Introduced
+159   Identity columns                                                        Pending
+160   Generated columns                                                       Pending
+161   Database schemas and namespaces                                         Introduced
+162   Tablespaces                                                             Pending
+163   PostgreSQL extensions                                                   Pending
+164   User-defined datatypes                                                  Pending
+165   ENUM types                                                              Introduced
+166   DOMAIN types                                                            Pending
+167   Composite types                                                         Introduced
+168   Range types                                                             Pending
+169   Multirange types                                                        Pending
+170   Collations                                                              Pending
+171   Foreign Data Wrappers (FDW)                                             Pending
+172   Database links – dblink                                                 Pending
+
+====================================================================================================
+Level 8: Indexing
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+173   Index fundamentals                                                      Introduced
+174   B-tree indexes                                                          Pending
+175   Hash indexes                                                            Pending
+176   GIN indexes                                                             Pending
+177   GiST indexes                                                            Pending
+178   SP-GiST indexes                                                         Pending
+179   BRIN indexes                                                            Pending
+180   Unique indexes                                                          Pending
+181   Composite indexes                                                       Pending
+182   Partial indexes                                                         Pending
+183   Expression indexes                                                      Pending
+184   Covering indexes                                                        Pending
+185   Multicolumn indexes                                                     Pending
+186   Operator classes and operator families                                  Pending
+187   Index selectivity                                                       Pending
+188   Index cardinality                                                       Pending
+189   Index ordering                                                          Pending
+190   Concurrent index creation                                               Pending
+191   Index maintenance                                                       Pending
+192   Index bloat                                                             Pending
+193   REINDEX                                                                 Pending
+194   Clustered storage and CLUSTER                                           Pending
+195   Index usage monitoring                                                  Pending
+
+====================================================================================================
+Level 9: Transactions and Concurrency
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+196   Transactions                                                            Covered
+197   ACID properties                                                         Covered
+198   COMMIT and ROLLBACK                                                     Covered
+199   SAVEPOINT                                                               Revision
+200   Autocommit                                                              Revision
+201   Transaction isolation levels                                            Revision
+202   READ UNCOMMITTED                                                        Revision
+203   READ COMMITTED                                                          Revision
+204   REPEATABLE READ                                                         Revision
+205   SERIALIZABLE                                                            Revision
+206   Dirty reads                                                             Revision
+207   Non-repeatable reads                                                    Revision
+208   Phantom reads                                                           Revision
+209   Lost updates                                                            Pending
+210   Write skew                                                              Pending
+211   Race conditions                                                         Pending
+212   MVCC – Multi-Version Concurrency Control                                Pending
+213   Transaction snapshots                                                   Pending
+214   Transaction visibility                                                  Pending
+215   Transaction IDs – XID                                                   Pending
+216   Subtransactions                                                         Introduced
+217   Distributed transactions                                                Pending
+218   Two-phase commit – 2PC                                                  Pending
+219   Prepared transactions                                                   Pending
+220   Transaction retries                                                     Pending
+221   Idempotent database operations                                          Pending
+
+====================================================================================================
+Level 10: Database Locks
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+222   Database locking fundamentals                                           Pending
+223   Shared locks                                                            Pending
+224   Exclusive locks                                                         Pending
+225   Row-level locks                                                         Introduced
+226   Table-level locks                                                       Pending
+227   Page-level locks                                                        Pending
+228   Predicate locks                                                         Pending
+229   Advisory locks                                                          Pending
+230   Implicit locks                                                          Pending
+231   Explicit locks                                                          Pending
+232   Lock compatibility matrix                                               Pending
+233   SELECT FOR UPDATE                                                       Introduced
+234   SELECT FOR SHARE                                                        Pending
+235   SELECT FOR NO KEY UPDATE                                                Pending
+236   SELECT FOR KEY SHARE                                                    Pending
+237   NOWAIT                                                                  Pending
+238   SKIP LOCKED                                                             Pending
+239   Optimistic locking                                                      Pending
+240   Pessimistic locking                                                     Pending
+241   Deadlocks                                                               Pending
+242   Deadlock detection and prevention                                       Pending
+243   Lock contention                                                         Pending
+244   Lock escalation concepts and database differences                       Pending
+245   Lock timeouts                                                           Pending
+246   Blocking queries                                                        Pending
+247   Lock monitoring using pg_locks                                          Pending
+
+====================================================================================================
+Level 11: Database Design and Modelling
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+248   Conceptual data modelling                                               Pending
+249   Logical data modelling                                                  Pending
+250   Physical data modelling                                                 Pending
+251   Entity Relationship Diagrams (ERD)                                      Introduced
+252   Database cardinality                                                    Introduced
+253   Functional dependency                                                   Pending
+254   Partial dependency                                                      Pending
+255   Transitive dependency                                                   Pending
+256   First Normal Form – 1NF                                                 Revision
+257   Second Normal Form – 2NF                                                Revision
+258   Third Normal Form – 3NF                                                 Revision
+259   Boyce-Codd Normal Form – BCNF                                           Pending
+260   Fourth Normal Form – 4NF                                                Pending
+261   Fifth Normal Form – 5NF                                                 Pending
+262   Denormalization                                                         Pending
+263   Junction tables                                                         Introduced
+264   Bridge tables                                                           Pending
+265   Hierarchical data modelling                                             Pending
+266   Adjacency list model                                                    Pending
+267   Materialized path model                                                 Introduced
+268   Nested set model                                                        Pending
+269   Closure table model                                                     Pending
+270   Multi-tenant database modelling                                         Pending
+271   Temporal data modelling                                                 Pending
+272   Soft delete architecture                                                Covered
+273   Audit table design                                                      Pending
+274   Historical data management                                              Pending
+275   Entity Attribute Value – EAV model                                      Pending
+276   Database naming conventions                                             Introduced
+277   Schema evolution                                                        Pending
+
+====================================================================================================
+Level 12: Partitioning and Sharding
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+278   Horizontal partitioning                                                 Pending
+279   Vertical partitioning                                                   Pending
+280   Range partitioning                                                      Pending
+281   List partitioning                                                       Pending
+282   Hash partitioning                                                       Pending
+283   Subpartitioning                                                         Pending
+284   Default partitions                                                      Pending
+285   Partition pruning                                                       Pending
+286   Partition-wise joins                                                    Pending
+287   Partition-wise aggregation                                              Pending
+288   Partitioned indexes                                                     Pending
+289   Partition maintenance                                                   Pending
+290   Database sharding                                                       Pending
+291   Shard key selection                                                     Pending
+292   Consistent hashing                                                      Pending
+293   Resharding                                                              Pending
+294   Cross-shard queries                                                     Pending
+295   Shard rebalancing                                                       Pending
+296   Data locality                                                           Pending
+297   Distributed SQL                                                         Pending
+
+====================================================================================================
+Level 13: Query Performance and Optimization
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+298   SQL query execution lifecycle                                           Pending
+299   Query parser                                                            Pending
+300   Query analyzer                                                          Pending
+301   Query rewriter                                                          Pending
+302   Query planner                                                           Pending
+303   Query optimizer                                                         Pending
+304   Query executor                                                          Pending
+305   Cost-based optimization                                                 Pending
+306   Query execution plans                                                   Pending
+307   EXPLAIN                                                                 Pending
+308   EXPLAIN ANALYZE                                                         Pending
+309   Sequential scans                                                        Pending
+310   Index scans                                                             Pending
+311   Index-only scans                                                        Pending
+312   Bitmap scans                                                            Pending
+313   Nested loop joins                                                       Pending
+314   Hash joins                                                              Pending
+315   Merge joins                                                             Pending
+316   Cardinality estimation                                                  Pending
+317   Query statistics                                                        Pending
+318   Extended statistics                                                     Pending
+319   Predicate pushdown                                                      Pending
+320   Join elimination                                                        Pending
+321   Join ordering                                                           Pending
+322   Query plan caching                                                      Pending
+323   Generic and custom query plans                                          Introduced
+324   Query plan invalidation                                                 Pending
+325   Parallel query execution                                                Pending
+326   JIT compilation                                                         Pending
+327   Memory-based sorting                                                    Pending
+328   External disk sorting                                                   Pending
+329   Temporary disk spills                                                   Pending
+330   N+1 query problem                                                       Pending
+331   SARGable queries                                                        Pending
+332   Query hints and PostgreSQL alternatives                                 Pending
+333   Query rewriting techniques                                              Pending
+334   Set-based processing                                                    Covered
+335   Query performance benchmarking                                          Pending
+
+====================================================================================================
+Level 14: PostgreSQL Internal Architecture
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+336   PostgreSQL process architecture                                         Pending
+337   Client-server architecture                                              Pending
+338   Postmaster and backend processes                                        Pending
+339   Shared memory architecture                                              Pending
+340   Shared buffers                                                          Pending
+341   Local buffers                                                           Pending
+342   work_mem                                                                Pending
+343   maintenance_work_mem                                                    Pending
+344   effective_cache_size                                                    Pending
+345   WAL buffers                                                             Pending
+346   Operating system page cache                                             Pending
+347   Database pages and blocks                                               Pending
+348   Heap storage                                                            Pending
+349   Tuple architecture                                                      Pending
+350   Tuple headers                                                           Pending
+351   CTID                                                                    Pending
+352   xmin and xmax                                                           Pending
+353   HOT updates                                                             Pending
+354   TOAST storage                                                           Pending
+355   Free Space Map – FSM                                                    Pending
+356   Visibility Map – VM                                                     Pending
+357   Write-Ahead Logging – WAL                                               Pending
+358   Log Sequence Number – LSN                                               Pending
+359   WAL segments                                                            Pending
+360   Checkpoints                                                             Pending
+361   Checkpointer process                                                    Pending
+362   Background writer                                                       Pending
+363   WAL writer                                                              Pending
+364   WAL sender and receiver                                                 Pending
+365   Autovacuum launcher and workers                                         Pending
+366   Background workers                                                      Pending
+367   Database catalogs                                                       Pending
+368   Information schema                                                      Pending
+369   Object identifiers – OID                                                Pending
+370   Buffer management                                                       Pending
+371   Database I/O architecture                                               Pending
+372   Crash recovery                                                          Pending
+
+====================================================================================================
+Level 15: Database Maintenance
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+373   VACUUM                                                                  Pending
+374   VACUUM FULL                                                             Pending
+375   AUTOVACUUM                                                              Pending
+376   ANALYZE                                                                 Pending
+377   VACUUM ANALYZE                                                          Pending
+378   Dead tuples                                                             Pending
+379   Table bloat                                                             Pending
+380   Index bloat management                                                  Pending
+381   Transaction ID wraparound                                               Pending
+382   Transaction freezing                                                    Pending
+383   VACUUM FREEZE                                                           Pending
+384   Autovacuum tuning                                                       Pending
+385   Table statistics maintenance                                            Pending
+386   Database fragmentation                                                  Pending
+387   Disk space reclamation                                                  Pending
+388   Database housekeeping                                                   Pending
+389   Data retention policies                                                 Pending
+390   Historical data archiving                                               Pending
+
+====================================================================================================
+Level 16: Database Security
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+391   Database users and roles                                                Pending
+392   Role inheritance                                                        Pending
+393   GRANT and REVOKE                                                        Pending
+394   Database-level permissions                                              Pending
+395   Schema-level permissions                                                Pending
+396   Table-level permissions                                                 Pending
+397   Column-level permissions                                                Pending
+398   Row-level security – RLS                                                Pending
+399   Role-based access control – RBAC                                        Pending
+400   Object ownership                                                        Pending
+401   Default privileges                                                      Pending
+402   SECURITY DEFINER                                                        Pending
+403   SECURITY INVOKER                                                        Pending
+404   Secure search_path                                                      Pending
+405   SQL injection                                                           Introduced
+406   Database authentication                                                 Pending
+407   SCRAM-SHA-256 authentication                                            Pending
+408   pg_hba.conf                                                             Pending
+409   SSL and TLS connections                                                 Pending
+410   Encryption at rest                                                      Pending
+411   Encryption in transit                                                   Pending
+412   Column-level encryption                                                 Pending
+413   Data masking                                                            Pending
+414   Data anonymization                                                      Pending
+415   Database auditing                                                       Pending
+416   pgAudit extension                                                       Pending
+417   Credential rotation                                                     Pending
+418   Least privilege principle                                               Pending
+419   Database network security                                               Pending
+
+====================================================================================================
+Level 17: Backup and Recovery
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+420   Database backup fundamentals                                            Pending
+421   Logical backups                                                         Pending
+422   Physical backups                                                        Pending
+423   Full backups                                                            Pending
+424   Incremental backups                                                     Pending
+425   Differential backup concepts                                            Pending
+426   Continuous archiving                                                    Pending
+427   WAL archiving                                                           Pending
+428   Point-in-Time Recovery – PITR                                           Pending
+429   pg_dump                                                                 Pending
+430   pg_dumpall                                                              Pending
+431   pg_restore                                                              Pending
+432   pg_basebackup                                                           Pending
+433   Backup verification                                                     Pending
+434   Backup retention                                                        Pending
+435   Database snapshots                                                      Pending
+436   Recovery Point Objective – RPO                                          Pending
+437   Recovery Time Objective – RTO                                           Pending
+438   Disaster recovery                                                       Pending
+439   Recovery testing                                                        Pending
+440   Cross-region backup strategies                                          Pending
+
+====================================================================================================
+Level 18: Replication and High Availability
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+441   Database replication                                                    Pending
+442   Physical replication                                                    Pending
+443   Logical replication                                                     Pending
+444   Streaming replication                                                   Pending
+445   Synchronous replication                                                 Pending
+446   Asynchronous replication                                                Pending
+447   Primary-replica architecture                                            Pending
+448   Read replicas                                                           Pending
+449   Hot standby                                                             Pending
+450   Warm standby                                                            Pending
+451   Replication slots                                                       Pending
+452   Publications                                                            Pending
+453   Subscriptions                                                           Pending
+454   Logical decoding                                                        Pending
+455   Replication lag                                                         Pending
+456   Cascading replication                                                   Pending
+457   Replication conflict handling                                           Pending
+458   Database failover                                                       Pending
+459   Database switchover                                                     Pending
+460   Automatic failover                                                      Pending
+461   Split-brain problem                                                     Pending
+462   Quorum                                                                  Pending
+463   Leader election                                                         Pending
+464   Database clustering                                                     Pending
+465   Read-write splitting                                                    Pending
+466   Load balancing                                                          Pending
+467   Patroni                                                                 Pending
+468   repmgr                                                                  Pending
+469   Multi-zone database architecture                                        Pending
+470   Multi-region database architecture                                      Pending
+
+====================================================================================================
+Level 19: Connection and Resource Management
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+471   Database connections                                                    Introduced
+472   Database sessions                                                       Introduced
+473   Connection pooling                                                      Pending
+474   PgBouncer                                                               Pending
+475   Pgpool-II                                                               Pending
+476   Session pooling                                                         Pending
+477   Transaction pooling                                                     Pending
+478   Statement pooling                                                       Pending
+479   Connection limits                                                       Pending
+480   Connection exhaustion                                                   Pending
+481   Idle connections                                                        Pending
+482   Idle-in-transaction sessions                                            Pending
+483   Connection leaks                                                        Pending
+484   Statement timeout                                                       Pending
+485   Transaction timeout                                                     Pending
+486   Idle session timeout                                                    Pending
+487   TCP keepalive                                                           Pending
+488   Database resource management                                            Pending
+489   Database workload management                                            Pending
+
+====================================================================================================
+Level 20: Database Monitoring and Troubleshooting
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+490   Database monitoring                                                     Pending
+491   PostgreSQL logging                                                      Pending
+492   Slow query logging                                                      Pending
+493   pg_stat_activity                                                        Pending
+494   pg_stat_statements                                                      Pending
+495   pg_stat_database                                                        Pending
+496   pg_stat_user_tables                                                     Pending
+497   pg_stat_user_indexes                                                    Pending
+498   pg_stat_replication                                                     Pending
+499   pg_stat_io                                                              Pending
+500   pg_locks                                                                Pending
+501   pg_cursors                                                              Covered
+502   auto_explain                                                            Pending
+503   Cache hit ratio                                                         Pending
+504   Transaction throughput – TPS                                            Pending
+505   Query latency                                                           Pending
+506   Connection utilization                                                  Pending
+507   CPU utilization                                                         Pending
+508   Memory utilization                                                      Pending
+509   Disk IOPS                                                               Pending
+510   Disk throughput                                                         Pending
+511   Database wait events                                                    Pending
+512   Blocking session analysis                                               Pending
+513   Deadlock monitoring                                                     Pending
+514   Replication monitoring                                                  Pending
+515   Autovacuum monitoring                                                   Pending
+516   WAL growth monitoring                                                   Pending
+517   Database alerting                                                       Pending
+518   Database capacity planning                                              Pending
+
+====================================================================================================
+Level 21: SQL for Data Engineering
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+519   Bulk INSERT                                                             Introduced
+520   Bulk UPDATE                                                             Introduced
+521   Bulk DELETE                                                             Introduced
+522   COPY command                                                            Pending
+523   Batch processing                                                        Introduced
+524   Incremental data loading                                                Introduced
+525   Full data loading                                                       Introduced
+526   Change Data Capture – CDC                                               Introduced
+527   Timestamp-based CDC                                                     Introduced
+528   Log-based CDC                                                           Introduced
+529   Trigger-based CDC                                                       Pending
+530   Watermark processing                                                    Introduced
+531   Checkpointing                                                           Introduced
+532   Staging tables                                                          Pending
+533   Data deduplication                                                      Introduced
+534   Data cleansing                                                          Introduced
+535   Data validation                                                         Introduced
+536   Data quality constraints                                                Introduced
+537   ETL and ELT                                                             Introduced
+538   Slowly Changing Dimensions – SCD                                        Introduced
+539   Fact tables                                                             Pending
+540   Dimension tables                                                        Pending
+541   Star schema                                                             Pending
+542   Snowflake schema                                                        Pending
+543   Data marts                                                              Pending
+544   Data warehouses                                                         Introduced
+545   OLTP                                                                    Pending
+546   OLAP                                                                    Pending
+547   Row-oriented storage                                                    Pending
+548   Column-oriented storage                                                 Pending
+549   Schema drift                                                            Pending
+550   Data reconciliation                                                     Pending
+551   Data lineage                                                            Introduced
+552   Data archiving                                                          Pending
+553   Data lifecycle management                                               Pending
+
+====================================================================================================
+Level 22: Advanced PostgreSQL Features
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+554   JSONB document storage                                                  Pending
+555   Array-based storage                                                     Pending
+556   Full-text search                                                        Pending
+557   tsvector and tsquery                                                    Pending
+558   Trigram search – pg_trgm                                                Pending
+559   Fuzzy string matching                                                   Pending
+560   Geospatial queries – PostGIS                                            Pending
+561   Vector search – pgvector                                                Pending
+562   Similarity search                                                       Pending
+563   Approximate nearest-neighbour indexes                                   Pending
+564   Time-series databases – TimescaleDB                                     Pending
+565   LISTEN and NOTIFY                                                       Pending
+566   Database notifications                                                  Pending
+567   Database-backed job queues                                              Pending
+568   Database scheduling – pg_cron                                           Pending
+569   Large objects                                                           Pending
+570   BYTEA binary storage                                                    Pending
+571   Custom SQL operators                                                    Pending
+572   Custom aggregate functions                                              Pending
+573   Custom casts                                                            Pending
+574   Custom procedural languages                                             Pending
+575   PL/Python                                                               Pending
+576   Foreign data federation                                                 Pending
+577   PostgreSQL wire protocol                                                Pending
+578   Table access methods                                                    Pending
+579   Session configuration parameters                                        Pending
+580   PostgreSQL configuration files                                          Pending
+581   System catalogs and metadata querying                                   Pending
+582   Database introspection                                                  Pending
+
+====================================================================================================
+Level 23: Production Database Development and DevOps
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+583   Database coding standards                                               Pending
+584   SQL version control                                                     Pending
+585   Database migrations                                                     Introduced
+586   Schema migration                                                        Introduced
+587   Data migration                                                          Introduced
+588   Zero-downtime migrations                                                Pending
+589   Backward-compatible schema changes                                      Pending
+590   Expand-and-contract migration pattern                                   Pending
+591   Database rollback strategies                                            Pending
+592   Flyway                                                                  Pending
+593   Liquibase                                                               Pending
+594   Alembic                                                                 Pending
+595   Database unit testing                                                   Pending
+596   pgTAP                                                                   Pending
+597   Database integration testing                                            Pending
+598   Database load testing                                                   Pending
+599   Database stress testing                                                 Pending
+600   Database regression testing                                             Pending
+601   Database CI/CD pipelines                                                Pending
+602   Database deployment strategies                                          Pending
+603   Blue-green database deployments                                         Pending
+604   Database environment management                                         Pending
+605   Database configuration management                                       Pending
+606   PostgreSQL major version upgrades                                       Pending
+607   pg_upgrade                                                              Pending
+608   Database driver architecture                                            Pending
+609   ORM vs raw SQL                                                          Pending
+610   Object-relational impedance mismatch                                    Pending
+611   Database error handling in backend applications                         Introduced
+612   Retry and exponential backoff                                           Pending
+
+====================================================================================================
+Level 24: Database System Design
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+613   Database high-level design                                              Pending
+614   Database low-level design                                               Pending
+615   Database scalability                                                    Pending
+616   Vertical scaling                                                        Pending
+617   Horizontal scaling                                                      Pending
+618   CAP theorem                                                             Pending
+619   PACELC theorem                                                          Pending
+620   Strong consistency                                                      Pending
+621   Eventual consistency                                                    Pending
+622   Read-after-write consistency                                            Pending
+623   Distributed consistency models                                          Pending
+624   Database caching                                                        Pending
+625   Cache-aside pattern                                                     Pending
+626   Write-through caching                                                   Pending
+627   Write-back caching                                                      Pending
+628   Cache invalidation                                                      Pending
+629   CQRS                                                                    Pending
+630   Event sourcing                                                          Pending
+631   Transactional outbox pattern                                            Pending
+632   Transactional inbox pattern                                             Pending
+633   Saga pattern                                                            Pending
+634   Database per microservice                                               Pending
+635   Shared database pattern                                                 Pending
+636   Database proxy architecture                                             Pending
+637   Polyglot persistence                                                    Pending
+638   SQL vs NoSQL database selection                                         Introduced
+639   Multi-tenant database architecture                                      Pending
+640   Database federation                                                     Pending
+641   Distributed query processing                                            Pending
+642   Data consistency across microservices                                   Pending
+643   Database bottleneck identification                                      Pending
+644   Database cost optimization                                              Pending
+645   Database reliability engineering                                        Pending
+
+====================================================================================================
+Level 25: Cloud Database Architecture
+====================================================================================================
+No.   Major concept                                                           Status
+----------------------------------------------------------------------------------------------------
+646   Self-managed vs managed databases                                       Introduced
+647   Amazon RDS                                                              Introduced
+648   Amazon Aurora                                                           Pending
+649   Aurora storage architecture                                             Pending
+650   Aurora Serverless                                                       Pending
+651   Amazon RDS Proxy                                                        Pending
+652   Google Cloud SQL                                                        Introduced
+653   Google AlloyDB                                                          Pending
+654   Google Cloud Spanner                                                    Pending
+655   Azure Database for PostgreSQL                                           Pending
+656   Serverless PostgreSQL architecture                                      Pending
+657   Cloud database networking                                               Introduced
+658   Public and private database endpoints                                   Introduced
+659   Cloud database IAM authentication                                       Pending
+660   Cloud database encryption and KMS                                       Pending
+661   Cloud database parameter groups                                         Pending
+662   Cloud database maintenance windows                                      Pending
+663   Cloud database autoscaling                                              Pending
+664   Cloud database failover architecture                                    Pending
+665   Cloud database migration services                                       Pending
+666   Cloud database monitoring                                               Pending
+667   Cloud database cost optimization                                        Pending
+
+====================================================================================================
+MAIN ROADMAP STATUS SUMMARY
+====================================================================================================
+Covered: 64
+Introduced: 61
+Revision: 23
+In progress: 2
+Pending: 517
+
+Next recommended major topic: User-defined functions (109), then Triggers (138).
+
+APPENDIX A: STORED PROCEDURES — DETAILED 185-TOPIC ROADMAP
+Separate numbering from Part 1.
+
+----------------------------------------------------------------------------------------------------
+Level 1: Stored Procedure Fundamentals
+----------------------------------------------------------------------------------------------------
+001. What is a stored procedure?
+002. Why do we use stored procedures?
+003. CREATE PROCEDURE
+004. CREATE OR REPLACE PROCEDURE
+005. CALL statement
+006. PL/pgSQL language
+007. BEGIN and END blocks
+008. Dollar quoting ($$)
+009. DROP PROCEDURE
+010. ALTER PROCEDURE
+
+----------------------------------------------------------------------------------------------------
+Level 2: Parameters, Variables and Datatypes
+----------------------------------------------------------------------------------------------------
+011. IN parameters
+012. OUT parameters
+013. INOUT parameters
+014. Multiple parameters
+015. Default parameters
+016. Named and positional parameters
+017. DECLARE block
+018. Variable initialization
+019. Assignment operator (:=)
+020. Constants
+021. Variable scope and nested blocks
+022. %TYPE datatype
+023. %ROWTYPE datatype
+024. RECORD datatype
+
+----------------------------------------------------------------------------------------------------
+Level 3: Database Operations Inside Procedures
+----------------------------------------------------------------------------------------------------
+025. INSERT inside procedures
+026. UPDATE inside procedures
+027. DELETE inside procedures
+028. SELECT INTO
+029. SELECT INTO STRICT
+030. RETURNING INTO
+031. UPSERT using ON CONFLICT
+032. JOIN operations inside procedures
+033. Aggregate functions inside procedures
+034. Multiple table operations
+035. FOUND keyword
+036. GET DIAGNOSTICS and ROW_COUNT
+037. PERFORM statement
+
+----------------------------------------------------------------------------------------------------
+Level 4: Conditional Statements
+----------------------------------------------------------------------------------------------------
+038. IF statement
+039. IF ELSE statement
+040. IF ELSIF ELSE statement
+041. Nested IF statements
+042. Simple CASE statement
+043. Searched CASE statement
+044. NULL handling
+045. EXISTS and NOT EXISTS
+046. Early exit using RETURN
+
+----------------------------------------------------------------------------------------------------
+Level 5: Loops and Iterations
+----------------------------------------------------------------------------------------------------
+047. Basic LOOP
+048. FOR LOOP
+049. WHILE LOOP
+050. FOREACH LOOP
+051. Looping through query results
+052. Nested loops
+053. EXIT statement
+054. CONTINUE statement
+055. Loop labels
+
+----------------------------------------------------------------------------------------------------
+Level 6: Error and Exception Handling
+----------------------------------------------------------------------------------------------------
+056. RAISE NOTICE
+057. RAISE INFO
+058. RAISE WARNING
+059. RAISE EXCEPTION
+060. EXCEPTION WHEN
+061. EXCEPTION WHEN OTHERS
+062. Custom error messages
+063. SQLSTATE error codes
+064. SQLERRM
+065. GET STACKED DIAGNOSTICS
+066. Handling duplicate records
+067. Handling constraint violations
+068. Handling missing records
+069. Re-throwing exceptions
+070. Error logging and auditing
+
+----------------------------------------------------------------------------------------------------
+Level 7: Transaction Management
+----------------------------------------------------------------------------------------------------
+071. ACID properties
+072. Transactions inside procedures
+073. COMMIT
+074. ROLLBACK
+075. COMMIT AND CHAIN
+076. ROLLBACK AND CHAIN
+077. Implicit subtransactions
+078. Transaction control restrictions
+079. Transaction isolation levels
+080. Atomic operations
+081. Partial failure handling
+
+----------------------------------------------------------------------------------------------------
+Level 8: Cursors
+----------------------------------------------------------------------------------------------------
+082. What is a cursor?
+083. Implicit cursors
+084. Explicit cursors
+085. REFCURSOR
+086. OPEN cursor
+087. FETCH cursor
+088. MOVE cursor
+089. CLOSE cursor
+090. Parameterized cursors
+091. Cursor FOR LOOP
+092. WHERE CURRENT OF
+093. Cursor performance limitations
+
+----------------------------------------------------------------------------------------------------
+Level 9: Advanced Stored Procedures
+----------------------------------------------------------------------------------------------------
+094. Nested procedure calls
+095. Recursive procedures
+096. Procedure overloading
+097. Dynamic SQL
+098. EXECUTE statement
+099. EXECUTE USING
+100. FORMAT function
+101. QUOTE_IDENT and QUOTE_LITERAL
+102. Temporary tables
+103. Common Table Expressions (CTEs)
+104. Arrays inside procedures
+105. JSON and JSONB processing
+106. Composite datatypes
+107. Bulk INSERT
+108. Bulk UPDATE
+109. Batch processing
+110. Idempotent procedures
+
+----------------------------------------------------------------------------------------------------
+Level 10: Concurrency and Locking
+----------------------------------------------------------------------------------------------------
+111. Concurrent procedure execution
+112. Race conditions
+113. Row-level locking
+114. Table-level locking
+115. SELECT FOR UPDATE
+116. SELECT FOR SHARE
+117. NOWAIT
+118. SKIP LOCKED
+119. Advisory locks
+120. Deadlocks
+121. Deadlock prevention
+122. Optimistic locking
+123. Pessimistic locking
+124. Serialization failures
+125. Transaction retry mechanisms
+
+----------------------------------------------------------------------------------------------------
+Level 11: Security and Permissions
+----------------------------------------------------------------------------------------------------
+126. Procedure ownership
+127. GRANT EXECUTE
+128. REVOKE EXECUTE
+129. SECURITY DEFINER
+130. SECURITY INVOKER
+131. Role-based access control
+132. SQL injection prevention
+133. Schema-based organization
+134. Secure search_path configuration
+135. Row-level security
+136. Sensitive data handling
+
+----------------------------------------------------------------------------------------------------
+Level 12: Performance Optimization
+----------------------------------------------------------------------------------------------------
+137. Query execution plans
+138. EXPLAIN
+139. EXPLAIN ANALYZE
+140. Index utilization
+141. Query plan caching
+142. Generic vs custom query plans
+143. Set-based vs row-by-row processing
+144. Avoiding unnecessary cursors
+145. Batch size optimization
+146. Procedure execution monitoring
+147. pg_stat_statements
+148. auto_explain
+149. Slow query troubleshooting
+150. Lock contention troubleshooting
+
+----------------------------------------------------------------------------------------------------
+Level 13: Production Development
+----------------------------------------------------------------------------------------------------
+151. Procedure naming conventions
+152. Procedure documentation
+153. Procedure versioning
+154. Database migrations
+155. Unit testing stored procedures
+156. Integration testing
+157. Debugging procedures
+158. Calling procedures from Python
+159. Calling procedures from Node.js
+160. Calling procedures from .NET
+161. Connection pooling
+162. CI/CD for stored procedures
+163. Production deployment and rollback
+164. Stored procedures vs functions
+165. Stored procedures vs triggers
+166. Stored procedures vs backend business logic
+
+----------------------------------------------------------------------------------------------------
+Level 14: Real-time Practical Scenarios
+----------------------------------------------------------------------------------------------------
+167. Employee registration system
+168. Employee salary increment
+169. Department-wise bonus calculation
+170. Employee attendance management
+171. Payroll processing system
+172. Bank account money transfer
+173. E-commerce order creation
+174. Inventory management
+175. Payment processing
+176. Duplicate record prevention
+177. Audit trail management
+178. Soft delete implementation
+179. Historical data archiving
+180. Bulk data migration
+181. Incremental data loading
+182. Data validation and cleansing
+183. Failed transaction recovery
+184. Concurrent ticket booking
+185. Database-backed job queue
+
+Procedure learning notes:
+- Fundamentals, parameters, conditionals, loops, cursors and Dynamic SQL were covered.
+- Transaction management was skipped at your request because you already know it.
+- Database operations and exception handling are partially covered.
+- Nested/recursive procedures, overloading, temporary tables and later advanced sections remain to study.
+
+====================================================================================================
+APPENDIX B: DETAILED CURSOR ROADMAP
+====================================================================================================
+
+Cursor fundamentals
+--------------------------------------------------
+- What is a cursor?
+- Why do we need cursors?
+- Cursor internal architecture
+- Portal and query execution state
+- Cursor position management
+- Cursor lifecycle
+- Implicit cursor
+- Explicit cursor
+- Server-side cursors
+- Client-side cursors and driver buffering
+
+Cursor types
+--------------------------------------------------
+- Bound cursor
+- Unbound cursor
+- Parameterized cursor
+- REFCURSOR datatype
+- SCROLL cursor
+- NO SCROLL cursor
+- WITH HOLD cursor
+- WITHOUT HOLD cursor
+- Read-only cursor usage
+- Updatable cursor
+- INSENSITIVE cursor
+- ASENSITIVE cursor
+- SENSITIVE cursor concept and PostgreSQL limitation
+- Text cursor
+- Binary cursor
+
+Cursor operations
+--------------------------------------------------
+- DECLARE CURSOR
+- OPEN
+- FETCH
+- FETCH INTO variables
+- FETCH INTO RECORD
+- FETCH INTO %ROWTYPE
+- FETCH NEXT
+- FETCH PRIOR
+- FETCH FIRST
+- FETCH LAST
+- FETCH ABSOLUTE
+- FETCH RELATIVE
+- FETCH FORWARD
+- FETCH BACKWARD
+- FETCH ALL
+- MOVE
+- CLOSE
+- Reopening cursors
+- FOUND with FETCH
+
+Advanced cursor operations
+--------------------------------------------------
+- Cursor FOR LOOP
+- Multiple cursors
+- Nested cursors
+- Parameterized cursor FOR LOOP
+- Named cursor parameters
+- Dynamic SQL cursors
+- OPEN FOR EXECUTE
+- OPEN FOR EXECUTE USING
+- WHERE CURRENT OF
+- Cursor-based UPDATE
+- Cursor-based DELETE
+- FOR UPDATE with cursors
+- Returning REFCURSOR from procedures
+- Fetching batches from backend applications
+
+Production and performance
+--------------------------------------------------
+- Cursor memory management
+- Cursor materialization
+- Cursor transaction lifecycle
+- Cursor snapshot visibility
+- Cursor and MVCC
+- Cursor row locking
+- Cursor lock contention
+- Cursor and connection pooling
+- Cursor monitoring using pg_cursors
+- Cursor resource cleanup
+- Cursor batch size optimization
+- Cursor network round trips
+- Cursor failure recovery
+- Persistent checkpointing
+- Cursor vs normal SELECT
+- Cursor vs FOR LOOP
+- Cursor vs set-based SQL
+- Cursor vs offset pagination
+- Cursor vs keyset pagination
+- Cursor-based API pagination
+- Cursor performance troubleshooting
+
+====================================================================================================
+APPENDIX C: DETAILED DYNAMIC SQL ROADMAP
+====================================================================================================
+- Static SQL vs Dynamic SQL
+- Runtime query construction
+- Dynamic table names
+- Dynamic column names
+- Dynamic schema names
+- Dynamic WHERE conditions
+- Dynamic ORDER BY
+- Dynamic aggregate operations
+- Optional query filters
+- Dynamic SELECT
+- Dynamic INSERT
+- Dynamic UPDATE
+- Dynamic DELETE
+- Dynamic DDL statements
+- EXECUTE INTO
+- EXECUTE INTO STRICT
+- EXECUTE USING
+- EXECUTE with RETURNING INTO
+- Dynamic SQL with RECORD
+- Dynamic SQL with cursors
+- FORMAT with %I
+- FORMAT with %L
+- FORMAT with %s
+- QUOTE_IDENT
+- QUOTE_LITERAL
+- QUOTE_NULLABLE
+- Parameter binding
+- Identifier quoting
+- Identifier allowlist validation
+- SQL injection prevention
+- Dynamic query execution plans
+- Dynamic SQL performance
+- Static vs dynamic query plan caching
+
+====================================================================================================
+APPENDIX D: ADDITIONAL STORED PROCEDURE SUPPORTING CONCEPTS
+====================================================================================================
+
+Conditional statements
+--------------------------------------------------
+- AND, OR and NOT operators
+- Comparison operators
+- IN and NOT IN
+- BETWEEN
+- LIKE and ILIKE
+- IS NULL and IS NOT NULL
+- COALESCE
+- NULLIF
+- IS DISTINCT FROM
+- IS NOT DISTINCT FROM
+- Three-valued Boolean logic
+- CASE expression vs CASE statement
+- Guard clause pattern
+
+Loops
+--------------------------------------------------
+- Forward FOR LOOP
+- Reverse FOR LOOP
+- FOR LOOP with BY
+- Integer-range iteration
+- Array iteration
+- Multidimensional array iteration
+- FOREACH with SLICE
+- RECORD-based iteration
+- %ROWTYPE-based iteration
+- EXIT WHEN
+- CONTINUE WHEN
+- Labelled EXIT
+- Labelled CONTINUE
+- Infinite loop prevention
+- Set-based vs iterative processing
+
+Exception handling
+--------------------------------------------------
+- RAISE DEBUG
+- RAISE LOG
+- RAISE USING
+- MESSAGE, DETAIL and HINT
+- Custom ERRCODE
+- Multiple exception handlers
+- Nested exception blocks
+- UNIQUE_VIOLATION
+- FOREIGN_KEY_VIOLATION
+- NOT_NULL_VIOLATION
+- CHECK_VIOLATION
+- DIVISION_BY_ZERO
+- NO_DATA_FOUND
+- TOO_MANY_ROWS
+- Exception propagation
+- Exception handling overhead
+- ASSERT statements
+- Database error-to-HTTP response mapping
+- Error log persistence and rollback behaviour
+
+Transactions
+--------------------------------------------------
+- Autocommit
+- Explicit and implicit transactions
+- SAVEPOINT outside PL/pgSQL blocks
+- ROLLBACK TO SAVEPOINT
+- Transaction boundaries
+- Transaction visibility
+- READ UNCOMMITTED
+- READ COMMITTED
+- REPEATABLE READ
+- SERIALIZABLE
+- Dirty reads
+- Non-repeatable reads
+- Phantom reads
+- Transaction snapshots
+- Transaction failures
+- Transaction retries
+- Long-running transactions
+- Transaction timeouts
+- MVCC (Multi-Version Concurrency Control)
+
+Temporary tables
+--------------------------------------------------
+- CREATE TEMP TABLE
+- Session-level temporary tables
+- Transaction-level temporary tables
+- ON COMMIT PRESERVE ROWS
+- ON COMMIT DELETE ROWS
+- ON COMMIT DROP
+- Temporary table indexes
+- Temporary table statistics
+- Temporary vs permanent tables
+- Temporary vs unlogged tables
+- Temporary tables vs CTEs
+- Temporary tables inside procedures
+- Temporary tables with connection pooling
+- Temporary table cleanup
+- Staging table architecture
+
+Advanced CTE concepts
+--------------------------------------------------
+- WITH clause
+- Multiple CTEs
+- Nested CTEs
+- Recursive CTEs
+- CTE with INSERT
+- CTE with UPDATE
+- CTE with DELETE
+- CTE with RETURNING
+- MATERIALIZED CTE
+- NOT MATERIALIZED CTE
+- CTE execution plans
+
+Array processing
+--------------------------------------------------
+- Array declaration
+- Array initialization
+- Array input parameters
+- Array output parameters
+- Multidimensional arrays
+- Array indexing
+- ARRAY_AGG
+- UNNEST
+- ARRAY_APPEND
+- ARRAY_REMOVE
+- ARRAY_LENGTH
+- CARDINALITY
+- ANY operator
+- ALL operator
+- FOREACH with arrays
+- Bulk processing using arrays
+
+JSON and JSONB
+--------------------------------------------------
+- JSON datatype
+- JSONB datatype
+- JSON vs JSONB
+- JSON input parameters
+- JSON output parameters
+- JSON_BUILD_OBJECT
+- JSONB_BUILD_OBJECT
+- JSON_AGG
+- JSONB_AGG
+- JSONB_ARRAY_ELEMENTS
+- JSONB_TO_RECORD
+- JSONB_TO_RECORDSET
+- JSONB_SET
+- JSONB operators
+- Nested JSON processing
+- JSON validation
+- Bulk INSERT using JSON
+- Bulk UPDATE using JSON
+- JSONB indexing
+- GIN indexes
+
+Bulk and batch processing
+--------------------------------------------------
+- Multi-row INSERT
+- INSERT INTO SELECT
+- Bulk UPDATE using JOIN
+- UPDATE FROM
+- DELETE USING
+- Bulk UPSERT
+- MERGE statement
+- COPY command
+- Batch size selection
+- Batch transaction management
+- Keyset-based batch processing
+- High-water mark processing
+- Checkpoint management
+- Incremental processing
+- Retry mechanisms
+- Duplicate prevention
+- Idempotency keys
+- Partial failure recovery
+
+Concurrency and locking
+--------------------------------------------------
+- Shared locks
+- Exclusive locks
+- Lock compatibility matrix
+- SELECT FOR NO KEY UPDATE
+- SELECT FOR KEY SHARE
+- Explicit table locking
+- Implicit locking
+- Session-level advisory locks
+- Transaction-level advisory locks
+- Lost update problem
+- Write skew
+- Lock waiting
+- Lock queues
+- Lock timeouts
+- Statement timeouts
+- Deadlock detection
+- Deadlock victim selection
+- Consistent lock ordering
+- Version-based optimistic locking
+- Concurrent UPSERT
+- Concurrent ticket booking
+- Concurrent inventory updates
+- Distributed application concurrency
+- Lock monitoring using pg_locks
+- Blocking query identification
+- pg_blocking_pids
+- MVCC and row versioning
+
+Security and permissions
+--------------------------------------------------
+- Database users and roles
+- Least privilege principle
+- Procedure execution permissions
+- Default privileges
+- PUBLIC role permissions
+- Table-level permissions
+- Column-level permissions
+- Schema permissions
+- Privilege escalation risks
+- Secure Dynamic SQL
+- Multi-tenant data isolation
+- Data masking
+- Sensitive parameter logging
+- Database auditing
+- Permission-based procedure design
+- Secure credential management
+
+Performance optimization
+--------------------------------------------------
+- Query parsing
+- Query planning
+- Query execution
+- Query optimizer
+- Cost-based optimization
+- Plan invalidation
+- Sequential scans
+- Index scans
+- Index-only scans
+- Bitmap scans
+- Nested loop joins
+- Hash joins
+- Merge joins
+- Composite indexes
+- Partial indexes
+- Expression indexes
+- Covering indexes
+- Index selectivity
+- Table statistics
+- ANALYZE
+- VACUUM
+- AUTOVACUUM
+- Table bloat
+- Index bloat
+- work_mem
+- shared_buffers
+- Temporary disk spills
+- WAL generation
+- Query I/O monitoring
+- CPU and memory utilization
+- Partition pruning
+- Parallel query execution
+- N+1 query problems
+- Function volatility categories
+- Performance benchmarking
+- Large dataset testing
+
+Production engineering
+--------------------------------------------------
+- Procedure coding standards
+- Parameter naming conventions
+- Input validation
+- Output contracts
+- Error response standards
+- Separation of responsibilities
+- Reusable procedure design
+- Backward compatibility
+- Database migration tools
+- Flyway
+- Liquibase
+- Alembic
+- pgTAP testing
+- Regression testing
+- Concurrency testing
+- Load testing
+- Database deployment strategies
+- Rollback scripts
+- Git-based version control
+- Database schema comparison
+- Database observability
+- Structured logging
+- Database monitoring and alerting
+- Connection management
+- PgBouncer
+- Database failover handling
+- Application retry policies
+- Database disaster recovery considerations
+
+====================================================================================================
+APPENDIX E: USER-DEFINED FUNCTIONS ROADMAP
+====================================================================================================
+- What is a function?
+- Why do we use functions?
+- Stored procedures vs functions
+- CREATE FUNCTION
+- Scalar functions
+- Table-valued functions
+- SQL language functions
+- PL/pgSQL functions
+- IN, OUT and INOUT parameters
+- RETURNS
+- RETURNS TABLE
+- RETURNS SETOF
+- RETURN NEXT
+- RETURN QUERY
+- RETURN QUERY EXECUTE
+- Function overloading
+- Recursive functions
+- Nested function calls
+- Dynamic SQL inside functions
+- IMMUTABLE functions
+- STABLE functions
+- VOLATILE functions
+- STRICT functions
+- Polymorphic functions
+- Variadic functions
+- SECURITY DEFINER
+- SECURITY INVOKER
+- Function performance optimization
+- Exception handling inside functions
+- Real-time function implementation
+
+====================================================================================================
+APPENDIX F: RELATED POSTGRESQL PROGRAMMING CONCEPTS
+====================================================================================================
+
+Functions and properties
+--------------------------------------------------
+- Scalar functions, table-valued functions, SETOF, RETURNS TABLE, RETURN NEXT, RETURN QUERY
+- IMMUTABLE, STABLE, VOLATILE, STRICT, PARALLEL SAFE
+
+Triggers
+--------------------------------------------------
+- BEFORE, AFTER, INSTEAD OF, row-level triggers, statement-level triggers
+- NEW, OLD, TG_OP, TG_TABLE_NAME
+- Constraint triggers, event triggers, transition tables
+
+Views
+--------------------------------------------------
+- Normal views, materialized views, updatable views
+
+Datatypes
+--------------------------------------------------
+- ENUM, DOMAIN, composite types, UUID, arrays, JSONB
+
+Constraints
+--------------------------------------------------
+- PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, NOT NULL, exclusion constraints
+
+Database objects
+--------------------------------------------------
+- Sequences, identity columns, schemas, extensions
+
+Advanced SQL
+--------------------------------------------------
+- LATERAL JOIN, window functions, recursive CTEs, MERGE
+
+Database internals
+--------------------------------------------------
+- MVCC, WAL, checkpoints, buffer management, query planner
+
+Scheduling
+--------------------------------------------------
+- pg_cron, pgAgent, external job schedulers
+
+Event-driven processing
+--------------------------------------------------
+- LISTEN, NOTIFY, transactional outbox pattern
+
+Administration
+--------------------------------------------------
+- pg_dump, pg_restore, replication, backup and recovery
+
+END OF ROADMAP
