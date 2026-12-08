@@ -1,0 +1,571 @@
+1. Compute
+- Amazon EC2
+- Amazon EC2 Auto Scaling
+- Amazon EC2 Image Builder
+- Amazon EC2 Spot Instances
+- Amazon EC2 Fleet
+- Amazon EC2 Dedicated Hosts
+- Amazon Lightsail
+- AWS Lambda
+- AWS Batch
+- AWS Elastic Beanstalk
+- AWS App Runner (existing customers)
+- AWS Fargate
+- AWS Outposts
+- AWS Local Zones
+- AWS Wavelength
+- AWS Parallel Computing Service (PCS)
+- AWS ParallelCluster
+- AWS Serverless Application Repository
+- Amazon Linux
+- AWS Graviton
+- AWS Nitro System
+- AWS Nitro Enclaves
+- AWS Trainium
+- AWS Inferentia
+2. Containers and Kubernetes
+- Amazon Elastic Container Service (ECS)
+- Amazon Elastic Kubernetes Service (EKS)
+- Amazon Elastic Container Registry (ECR)
+- AWS Fargate
+- Amazon ECS Anywhere
+- Amazon EKS Anywhere
+- Amazon EKS Auto Mode
+- Amazon ECS Express Mode
+- Amazon ECS Service Connect
+- Red Hat OpenShift Service on AWS (ROSA)
+- AWS App2Container
+- Bottlerocket
+- Karpenter
+3. Storage
+- Amazon Simple Storage Service (S3)
+- Amazon S3 Standard
+- Amazon S3 Intelligent-Tiering
+- Amazon S3 Standard-IA
+- Amazon S3 One Zone-IA
+- Amazon S3 Express One Zone
+- Amazon S3 Glacier Instant Retrieval
+- Amazon S3 Glacier Flexible Retrieval
+- Amazon S3 Glacier Deep Archive
+- Amazon S3 Tables
+- Amazon S3 Vectors
+- Amazon Elastic Block Store (EBS)
+- Amazon Elastic File System (EFS)
+- Amazon FSx for Windows File Server
+- Amazon FSx for Lustre
+- Amazon FSx for NetApp ONTAP
+- Amazon FSx for OpenZFS
+- AWS Storage Gateway
+- AWS Backup
+- AWS DataSync
+- AWS Transfer Family
+4. Databases
+- Amazon Relational Database Service (RDS)
+- Amazon RDS for PostgreSQL
+- Amazon RDS for MySQL
+- Amazon RDS for MariaDB
+- Amazon RDS for SQL Server
+- Amazon RDS for Oracle
+- Amazon RDS for Db2
+- Amazon RDS Custom
+- Amazon RDS Proxy
+- Amazon Aurora
+- Amazon Aurora PostgreSQL
+- Amazon Aurora MySQL
+- Amazon Aurora Serverless
+- Amazon Aurora DSQL
+- Amazon DynamoDB
+- Amazon DynamoDB Accelerator (DAX)
+- Amazon DynamoDB Streams
+- Amazon DocumentDB
+- Amazon ElastiCache
+- Amazon ElastiCache for Valkey
+- Amazon ElastiCache for Redis OSS
+- Amazon ElastiCache for Memcached
+- Amazon ElastiCache Serverless
+- Amazon MemoryDB
+- Amazon Neptune
+- Amazon Neptune Analytics
+- Amazon Keyspaces (Apache Cassandra)
+- Amazon Timestream for InfluxDB
+- Oracle Database@AWS
+5. Networking and content delivery
+- Amazon Virtual Private Cloud (VPC)
+- Amazon VPC IP Address Manager (IPAM)
+- Amazon VPC Lattice
+- VPC Peering
+- VPC Endpoints
+- VPC Flow Logs
+- AWS PrivateLink
+- AWS Transit Gateway
+- AWS Internet Gateway
+- AWS NAT Gateway
+- AWS Egress-Only Internet Gateway
+- AWS Direct Connect
+- AWS Site-to-Site VPN
+- AWS Client VPN
+- AWS Cloud WAN
+- AWS Global Accelerator
+- Amazon CloudFront
+- Amazon Route 53
+- Amazon Route 53 Resolver
+- Amazon Application Recovery Controller (ARC)
+- Amazon API Gateway
+- AWS Cloud Map
+- AWS Verified Access
+- AWS Elastic Load Balancing (ELB)
+- Application Load Balancer (ALB)
+- Network Load Balancer (NLB)
+- Gateway Load Balancer (GWLB)
+- Classic Load Balancer (CLB)
+- AWS Network Firewall
+- AWS Network Manager
+- AWS Network Security Manager
+- AWS Interconnect
+- AWS RTB Fabric
+6. Application integration and messaging
+- Amazon Simple Queue Service (SQS)
+- Amazon Simple Notification Service (SNS)
+- Amazon EventBridge
+- Amazon EventBridge Scheduler
+- Amazon EventBridge Pipes
+- Amazon EventBridge API Destinations
+- Amazon MQ
+- AWS Step Functions
+- Amazon Simple Workflow Service (SWF)
+- Amazon AppFlow
+- AWS AppSync
+- AWS AppSync Events
+- Amazon Managed Workflows for Apache Airflow (MWAA)
+- AWS B2B Data Interchange
+- Amazon Managed Streaming for Apache Kafka (MSK)
+- Amazon MSK Connect
+- Amazon MSK Serverless
+7. Security, identity and compliance
+- AWS Identity and Access Management (IAM)
+- AWS IAM Identity Center
+- AWS IAM Access Analyzer
+- AWS Security Token Service (STS)
+- Amazon Cognito
+- Amazon Cognito User Pools
+- Amazon Cognito Identity Pools
+- AWS Directory Service
+- AWS Managed Microsoft AD
+- AWS AD Connector
+- Amazon Verified Permissions
+- AWS Resource Access Manager (RAM)
+- AWS Secrets Manager
+- AWS Systems Manager Parameter Store
+- AWS Key Management Service (KMS)
+- AWS CloudHSM
+- AWS Certificate Manager (ACM)
+- AWS Private Certificate Authority
+- AWS Web Application Firewall (WAF)
+- AWS Shield Standard
+- AWS Shield Advanced
+- AWS Firewall Manager
+- Amazon GuardDuty
+- Amazon Inspector
+- Amazon Macie
+- Amazon Detective
+- AWS Security Hub
+- Amazon Security Lake
+- AWS Artifact
+- AWS Audit Manager (maintenance)
+- AWS Signer
+- AWS Payment Cryptography
+- AWS Security Incident Response
+- AWS Security Agent
+- AWS Assurance
+- AWS Continuum
+- AWS GovCloud
+8. Management and governance
+- AWS Organizations
+- AWS Control Tower
+- AWS Account Management
+- AWS CloudFormation
+- AWS CloudFormation StackSets
+- AWS Cloud Control API
+- AWS Systems Manager
+- AWS Systems Manager Session Manager
+- AWS Systems Manager Run Command
+- AWS Systems Manager Patch Manager
+- AWS Systems Manager Automation
+- AWS Systems Manager Fleet Manager
+- AWS Systems Manager State Manager
+- AWS Config
+- AWS CloudTrail
+- AWS Service Catalog
+- AWS Service Quotas
+- AWS Resource Groups
+- AWS Resource Explorer
+- AWS Tag Editor
+- AWS Trusted Advisor
+- AWS Health
+- AWS Health Dashboard
+- AWS Compute Optimizer
+- AWS License Manager
+- AWS Launch Wizard
+- AWS AppConfig
+- AWS Resilience Hub
+- AWS Well-Architected Tool
+- AWS User Notifications
+- AWS Service Management Connector
+- AWS Management Console
+- AWS Console Mobile Application
+- Amazon Data Lifecycle Manager
+- AWS Auto Scaling
+9. Monitoring, logging and observability
+- Amazon CloudWatch
+- Amazon CloudWatch Logs
+- Amazon CloudWatch Logs Insights
+- Amazon CloudWatch Metrics
+- Amazon CloudWatch Alarms
+- Amazon CloudWatch Dashboards
+- Amazon CloudWatch Container Insights
+- Amazon CloudWatch Lambda Insights
+- Amazon CloudWatch Application Insights
+- Amazon CloudWatch Application Signals
+- Amazon CloudWatch Synthetics
+- Amazon CloudWatch Real User Monitoring (RUM)
+- Amazon CloudWatch Internet Monitor
+- Amazon CloudWatch Network Monitor
+- Amazon CloudWatch Metric Streams
+- Amazon CloudWatch Database Insights
+- AWS X-Ray
+- Amazon Managed Grafana
+- Amazon Managed Service for Prometheus
+- AWS Distro for OpenTelemetry
+- AWS DevOps Agent
+- AWS Fault Injection Service (FIS)
+- AWS Incident Detection and Response
+10. Developer tools and DevOps
+- AWS CodeCommit
+- AWS CodeBuild
+- AWS CodeDeploy
+- AWS CodePipeline
+- AWS CodeArtifact
+- Amazon CodeCatalyst (existing customers)
+- AWS Cloud9 (existing customers)
+- AWS CloudShell
+- AWS Command Line Interface (CLI)
+- AWS Cloud Development Kit (CDK)
+- AWS Serverless Application Model (SAM)
+- AWS SAM CLI
+- AWS Infrastructure Composer
+- AWS CodeConnections
+- Amazon Q Developer
+- Kiro
+- AWS MCP Server
+- Agent Toolkit for AWS
+- AWS Tools for PowerShell
+- AWS Toolkit for Visual Studio
+- AWS Toolkit for Visual Studio Code
+- AWS Toolkit for JetBrains
+- AWS Toolkit for Azure DevOps
+- Amazon Corretto
+- AWS SDK for Python (Boto3)
+- AWS SDK for JavaScript
+- AWS SDK for .NET
+- AWS SDK for Java
+- AWS SDK for Go
+- AWS SDK for C++
+- AWS SDK for Rust
+- AWS SDK for PHP
+- AWS SDK for Ruby
+- AWS SDK for Kotlin
+- AWS SDK for Swift
+- AWS SDK for SAP ABAP
+Note: AWS CodeCommit reopened to new customers in November 2025. 
+AWS CodeCommit+1
+
+11. Analytics and big data
+- Amazon Athena
+- Amazon Redshift
+- Amazon Redshift Serverless
+- Amazon Redshift Spectrum
+- Amazon EMR
+- Amazon EMR Serverless
+- Amazon EMR on EKS
+- AWS Glue
+- AWS Glue Data Catalog
+- AWS Glue Studio
+- AWS Glue Data Quality
+- AWS Glue Schema Registry
+- AWS Lake Formation
+- Amazon Kinesis Data Streams
+- Amazon Kinesis Video Streams
+- Amazon Data Firehose
+- Amazon Managed Service for Apache Flink
+- Amazon OpenSearch Service
+- Amazon OpenSearch Serverless
+- Amazon OpenSearch Ingestion
+- Amazon CloudSearch
+- Amazon SageMaker Unified Studio
+- Amazon SageMaker Lakehouse
+- Amazon DataZone
+- AWS Quick (including business analytics capabilities formerly branded QuickSight)
+- AWS Clean Rooms
+- AWS Entity Resolution
+- AWS Data Exchange
+- AWS Data Pipeline (legacy)
+12. Artificial intelligence, machine learning and generative AI
+- Amazon Bedrock
+- Amazon Bedrock AgentCore
+- Amazon Bedrock Knowledge Bases
+- Amazon Bedrock Guardrails
+- Amazon Bedrock Flows
+- Amazon Bedrock Model Evaluation
+- Amazon Bedrock Model Customization
+- Amazon SageMaker AI
+- Amazon SageMaker Studio
+- Amazon SageMaker Canvas
+- Amazon SageMaker JumpStart
+- Amazon SageMaker HyperPod
+- Amazon SageMaker Pipelines
+- Amazon SageMaker Feature Store
+- Amazon SageMaker Model Registry
+- Amazon SageMaker Training
+- Amazon SageMaker Inference
+- Amazon SageMaker Processing
+- Amazon Nova
+- Amazon Nova Act
+- Amazon Q Business (maintenance)
+- Amazon Comprehend
+- Amazon Comprehend Medical
+- Amazon Lex
+- Amazon Polly
+- Amazon Rekognition
+- Amazon Textract
+- Amazon Transcribe
+- Amazon Transcribe Medical
+- Amazon Translate
+- Amazon Personalize
+- Amazon Kendra (maintenance)
+- Amazon Forecast (maintenance)
+- Amazon Fraud Detector (maintenance)
+- AWS Deep Learning AMIs
+- AWS Deep Learning Containers
+- AWS Neuron
+- AWS Greenlight
+- Claude Platform on AWS
+- AWS HealthLake
+- AWS HealthImaging
+- AWS HealthOmics
+13. Internet of Things (IoT)
+- AWS IoT Core
+- AWS IoT Device Management
+- AWS IoT Device Defender
+- AWS IoT Greengrass
+- AWS IoT SiteWise
+- AWS IoT TwinMaker
+- AWS IoT FleetWise (maintenance)
+- AWS IoT ExpressLink
+- AWS IoT Core for LoRaWAN
+- AWS IoT Core for Amazon Sidewalk
+- AWS IoT Wireless
+- FreeRTOS
+AWS IoT Core internal services and capabilities
+Since you are also learning IoT architecture, these are important to study individually.
+- MQTT Message Broker
+- Device Gateway
+- IoT Rules Engine
+- IoT SQL
+- Basic Ingest
+- Thing Registry
+- Thing Groups
+- Classic Device Shadows
+- Named Device Shadows
+- Device Shadow Versioning
+- IoT Jobs
+- Fleet Provisioning
+- Just-in-Time Provisioning (JITP)
+- Just-in-Time Registration (JITR)
+- Fleet Indexing
+- IoT Device Location
+- IoT Lifecycle Events
+- IoT Custom Authorizers
+- IoT Policies
+- IoT Certificates
+- IoT Credential Provider
+- IoT Device Tunneling
+- Over-the-Air Updates (OTA)
+- IoT Rules Republish Action
+- IoT Message Retention
+- MQTT Persistent Sessions
+- MQTT Shared Subscriptions
+14. Migration and data transfer
+- AWS Transform MGN (Application Migration Service)
+- AWS Application Discovery Service (existing customers)
+- AWS Database Migration Service (DMS)
+- AWS DMS Schema Conversion
+- AWS Schema Conversion Tool (SCT)
+- AWS Migration Hub (maintenance)
+- AWS Transform
+- AWS Mainframe Modernization
+- AWS Elastic Disaster Recovery (DRS)
+- AWS DataSync
+- AWS Transfer Family
+- AWS Data Transfer Terminal
+- Amazon Elastic VMware Service (EVS)
+- AWS App2Container
+15. Backup and disaster recovery
+- AWS Backup
+- AWS Backup Vault Lock
+- AWS Backup Audit Manager
+- AWS Elastic Disaster Recovery
+- Amazon EBS Snapshots
+- Amazon Data Lifecycle Manager
+- Amazon S3 Versioning
+- Amazon S3 Cross-Region Replication
+- Amazon S3 Same-Region Replication
+- Amazon S3 Object Lock
+- Amazon RDS Automated Backups
+- Amazon RDS Snapshots
+- Amazon Aurora Global Database
+- Amazon DynamoDB Global Tables
+- Amazon DynamoDB Point-in-Time Recovery
+- Amazon Application Recovery Controller
+16. Cloud financial management and cost optimization
+- AWS Billing and Cost Management
+- AWS Cost Explorer
+- AWS Budgets
+- AWS Cost and Usage Reports (CUR)
+- AWS Data Exports
+- AWS Cost Anomaly Detection
+- AWS Billing Conductor
+- AWS Cost Categories
+- AWS Pricing Calculator
+- AWS Savings Plans
+- AWS Reserved Instances
+- AWS Compute Optimizer
+- AWS Cost Optimization Hub
+- AWS Free Tier
+- AWS Payments Manager
+- AWS Flat-Rate Plans
+- AWS Sustainability
+- AWS Marketplace
+17. Frontend, web and mobile development
+- AWS Amplify
+- AWS Amplify Hosting
+- AWS Amplify Data
+- AWS Amplify Auth
+- AWS Amplify Storage
+- AWS Amplify UI
+- AWS AppSync
+- AWS Device Farm
+- Amazon Location Service
+- Amazon Cognito
+- AWS End User Messaging SMS
+- AWS End User Messaging Push
+- AWS End User Messaging Social
+- AWS End User Messaging Voice
+- AWS App Studio
+18. Email, communication and notification
+- Amazon Simple Email Service (SES)
+- Amazon SES Mail Manager
+- Amazon SES Virtual Deliverability Manager
+- Amazon Simple Notification Service (SNS)
+- Amazon Chime SDK
+- AWS End User Messaging
+- AWS Wickr
+- Amazon Connect Customer
+19. Business applications
+- AWS AppFabric
+- AWS App Studio
+- AWS App Monetization
+- Amazon WorkMail (legacy; check availability)
+- Amazon Connect Customer
+- Amazon Connect Decisions
+- Amazon Connect Health
+- Amazon Connect Talent
+- Amazon Connect Contact Lens
+- Amazon Connect Cases
+- Amazon Connect Customer Profiles
+- Amazon Connect Tasks
+- Amazon Connect Outbound Campaigns
+- AWS Supply Chain
+- AWS Quick
+- AWS B2B Data Interchange
+20. End-user computing
+- Amazon WorkSpaces
+- Amazon WorkSpaces Personal
+- Amazon WorkSpaces Pools
+- Amazon WorkSpaces Core
+- Amazon WorkSpaces Applications (formerly AppStream 2.0)
+- Amazon WorkSpaces Secure Browser (maintenance)
+- Amazon WorkSpaces Thin Client
+- Amazon DCV
+21. Media services
+- AWS Elemental MediaConnect
+- AWS Elemental MediaConvert
+- AWS Elemental MediaLive
+- AWS Elemental MediaPackage
+- AWS Elemental MediaTailor
+- AWS Elemental Inference
+- AWS Elemental Live
+- AWS Elemental Server
+- AWS Elemental Conductor
+- AWS Elemental Link
+- Amazon Interactive Video Service (IVS)
+- AWS Cloud Digital Interface (CDI)
+- AWS Deadline Cloud
+- Amazon Kinesis Video Streams
+22. Game development
+- Amazon GameLift Servers
+- Amazon GameLift Streams
+- Amazon GameLift FlexMatch
+- Amazon GameLift Anywhere
+- Amazon GameLift Realtime Servers
+23. Blockchain
+- Amazon Managed Blockchain
+- Amazon Managed Blockchain Access
+- Amazon Managed Blockchain Query
+24. Quantum computing
+- Amazon Braket
+- Amazon Braket Hybrid Jobs
+- Amazon Braket Quantum Simulators
+- Amazon Braket Quantum Processing Units
+25. Satellite and space technology
+- AWS Ground Station
+26. High-performance computing (HPC)
+- AWS Parallel Computing Service
+- AWS ParallelCluster
+- AWS Batch
+- Amazon EC2 HPC Instances
+- Elastic Fabric Adapter (EFA)
+- Amazon FSx for Lustre
+- AWS Research and Engineering Studio
+- AWS Graviton
+- AWS Trainium
+- AWS Inferentia
+27. Hybrid cloud, edge computing and multicloud
+- AWS Outposts
+- AWS Outposts Rack
+- AWS Outposts Servers
+- AWS Local Zones
+- AWS Wavelength
+- AWS Storage Gateway
+- Amazon ECS Anywhere
+- Amazon EKS Anywhere
+- AWS IoT Greengrass
+- AWS Direct Connect
+- AWS Site-to-Site VPN
+- AWS Systems Manager Hybrid Activations
+- Amazon Elastic VMware Service
+- Oracle Database@AWS
+- AWS Interconnect
+28. Customer support, training and professional services
+- AWS Support
+- AWS Managed Services (AMS)
+- AWS Professional Services
+- AWS Training and Certification
+- AWS Skill Builder
+- AWS re:Post
+- AWS re:Post Private
+- AWS Incident Detection and Response
+- AWS Partner Central
+- AWS Partner Network
+- AWS Marketplace
+- AWS Service Health Dashboard
+- AWS Personal Health Dashboard
