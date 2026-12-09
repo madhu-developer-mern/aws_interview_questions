@@ -1,0 +1,316 @@
+1. Redux Fundamentals
+1. What is Redux, and why do we need it in React applications?
+2. What problem does Redux solve?
+3. What is the difference between local state and global state?
+4. What is prop drilling, and how does Redux solve it?
+5. What are the three fundamental principles of Redux?
+6. What is unidirectional data flow in Redux?
+7. Explain the complete Redux action execution lifecycle.
+8. Can Redux work without React?
+9. When should you avoid using Redux?
+10. What is the difference between Redux, React Context API and Zustand?
+2. Redux Store and Memory Management
+11. Where does Redux store application data internally?
+12. How much data can a Redux store hold?
+13. What happens to Redux state when the browser is refreshed?
+14. How does Redux recover data after a page refresh?
+15. What is the difference between Redux storage and Local Storage?
+16. Can multiple browser tabs share the same Redux store?
+17. Can we create multiple Redux stores in a single application?
+18. What happens to Redux state when a React component unmounts?
+19. How does JavaScript garbage collection affect Redux memory management?
+20. How would you identify excessive Redux memory consumption?
+21. What happens if you store 1 GB of data in Redux?
+22. How would you clear the Redux store when a user logs out?
+23. What is preloaded state in Redux?
+24. Why should Redux stores normally be created outside React components?
+25. How would you isolate Redux stores in a server-side rendered application?
+3. Redux Persistence
+26. What is Redux Persist?
+27. What is the difference between persistence and rehydration?
+28. Where does Redux Persist store data?
+29. What happens when persisted data exceeds the Local Storage quota?
+30. Can Redux Persist use IndexedDB instead of Local Storage?
+31. What are the differences between Local Storage, Session Storage, IndexedDB and JavaScript memory?
+32. What are whitelist and blacklist configurations in Redux Persist?
+33. Should we persist the entire Redux store? Why or why not?
+34. How would you handle persisted state after changing the application's state structure?
+35. How would you prevent outdated persisted data from being displayed?
+36. How would you clear persisted data during logout?
+37. What are the security risks associated with Redux persistence?
+4. Actions, Reducers, Dispatch and Selectors
+38. What is an action in Redux?
+39. What is the difference between an action and an action creator?
+40. What is the purpose of the action payload?
+41. What is a reducer?
+42. Why must Redux reducers be pure functions?
+43. Why should reducers not perform API calls?
+44. What is dispatch, and how does it work internally?
+45. Can multiple reducers respond to the same dispatched action?
+46. What happens when no reducer handles a dispatched action?
+47. What is a selector?
+48. What is the difference between getState() and useSelector()?
+49. What is the difference between subscribe() and useSelector()?
+50. Why should Redux actions and state contain serializable data?
+51. What happens if you directly modify Redux state?
+52. Can Redux dispatch actions automatically without user interaction?
+5. Redux Toolkit and Slices
+53. What is Redux Toolkit, and why was it introduced?
+54. What is the difference between traditional Redux and Redux Toolkit?
+55. What is a Redux slice?
+56. What is the difference between a slice and a reducer?
+57. How does createSlice() generate actions automatically?
+58. What is the difference between reducers and extraReducers?
+59. What is the purpose of configureStore()?
+60. How does Redux Toolkit combine multiple reducers?
+61. What middleware does Redux Toolkit configure by default?
+62. What is the role of the Redux Provider?
+63. How does useDispatch() access the Redux store?
+64. How would you organize Redux slices in a large enterprise application?
+65. How would you dynamically inject reducers into an existing Redux store?
+6. Redux Middleware
+66. What is Redux middleware?
+67. Explain the complete middleware execution lifecycle.
+68. What is the difference between Redux middleware and backend middleware?
+69. What is the difference between next(action) and dispatch(action) inside middleware?
+70. Can middleware prevent an action from reaching a reducer?
+71. Can middleware modify an action before forwarding it?
+72. Can middleware access the current Redux state?
+73. How would you implement custom logging middleware?
+74. How would you implement WebSocket middleware?
+75. Why is middleware execution order important?
+76. How can middleware introduce an infinite dispatch loop?
+77. What is the difference between Redux Thunk, Redux Saga and Listener Middleware?
+78. How would you implement centralized frontend error handling using middleware?
+7. Redux Thunk and Asynchronous Operations
+79. What is Redux Thunk?
+80. Why does standard Redux not directly support dispatching asynchronous functions?
+81. What is createAsyncThunk()?
+82. Explain the lifecycle of pending, fulfilled and rejected actions.
+83. What is thunkAPI?
+84. What is the difference between throwing an error and using rejectWithValue()?
+85. What is the purpose of .unwrap()?
+86. How would you cancel an ongoing API request?
+87. How would you prevent duplicate API requests using createAsyncThunk()?
+88. How would you handle multiple dependent API requests?
+89. How would you implement retry logic for failed API calls?
+90. How would you handle race conditions between concurrent API requests?
+91. How would you prevent an older API response from overwriting newer state?
+92. When should you use Redux Thunk instead of RTK Query?
+8. RTK Query
+93. What is RTK Query, and why is it needed?
+94. What is the difference between Redux Thunk and RTK Query?
+95. How does RTK Query work internally?
+96. What is the difference between a query and a mutation?
+97. What is the purpose of createApi()?
+98. What is fetchBaseQuery()?
+99. How does RTK Query automatically generate React hooks?
+100. Where does RTK Query store API responses?
+101. How does RTK Query generate cache keys?
+102. How does RTK Query prevent duplicate API requests?
+103. What happens when multiple components subscribe to the same query?
+104. What is the difference between isLoading and isFetching?
+105. What is the purpose of skip and skipToken?
+106. What is the difference between a lazy query and a standard query?
+107. What is the purpose of injectEndpoints()?
+108. Why is one API slice per backend base URL generally recommended?
+109. How would you implement pagination using RTK Query?
+110. How would you implement infinite scrolling using RTK Query?
+111. How would you configure automatic API refetching?
+112. How would you implement centralized authentication and token refresh in RTK Query?
+9. Cache Lifecycle Management
+113. What is a cache hit?
+114. What is a cache miss?
+115. What is a cache key?
+116. What is the cache hit ratio?
+117. Explain the complete RTK Query cache lifecycle.
+118. What is TTL (Time to Live)?
+119. What is cache expiration?
+120. What is cache eviction?
+121. What is cache invalidation?
+122. What is the difference between cache expiration and cache invalidation?
+123. What is the difference between cache eviction and cache invalidation?
+124. What is stale data?
+125. How does RTK Query determine when unused cached data should be removed?
+126. What is the purpose of keepUnusedDataFor?
+127. Does RTK Query automatically refresh data every 60 seconds?
+128. What are providesTags and invalidatesTags?
+129. How would you invalidate only a particular tracker instead of invalidating the entire tracker list?
+130. What is polling?
+131. What is the difference between polling and cache invalidation?
+132. What is the difference between polling and WebSocket streaming?
+133. How would you balance cache freshness with backend infrastructure costs?
+134. How would you prevent excessive cache accumulation in a large application?
+10. State Normalization
+135. What is state normalization in Redux?
+136. Why is normalized state preferred for large entity collections?
+137. What is the difference between normalized and denormalized state?
+138. How does normalization improve record lookup performance?
+139. What are ids and entities in normalized Redux state?
+140. What is createEntityAdapter()?
+141. What is the difference between addOne(), updateOne() and upsertOne()?
+142. How would you represent relationships between users, trips and trackers in Redux?
+143. How does normalization prevent duplicate data?
+144. Does RTK Query automatically normalize entities across multiple cached API responses?
+145. When should you avoid state normalization?
+146. How would you normalize and manage 100,000 tracker records?
+11. Memoization and Reselect
+147. What is memoization?
+148. What is Reselect?
+149. What is the purpose of createSelector()?
+150. What is the difference between a normal selector and a memoized selector?
+151. How does Reselect determine when to recalculate a result?
+152. What happens when a selector returns a new array every time?
+153. What is referential equality?
+154. What is the difference between useMemo(), React.memo() and Reselect?
+155. Can memoization increase memory consumption?
+156. When should you avoid memoizing selectors?
+157. How would you create a parameterized selector?
+158. How would you optimize expensive dashboard KPI calculations using memoized selectors?
+12. Immutability, Immer and Structural Sharing
+159. What is immutability in Redux?
+160. Why is immutability important for Redux?
+161. What is the difference between mutable and immutable state updates?
+162. What is Immer?
+163. How does Immer use JavaScript proxies?
+164. Why does Redux Toolkit allow mutation-style reducer code?
+165. What is structural sharing?
+166. What is the difference between shallow copying and deep copying?
+167. How does structural sharing reduce memory allocations?
+168. Does Redux copy the entire store whenever a single property changes?
+169. How does structural sharing help React Redux detect state changes?
+170. What happens if you mutate an object retrieved using store.getState()?
+171. How does Immer interact with JavaScript garbage collection?
+172. What are the performance trade-offs of using Immer for large, frequently updated collections?
+13. Optimistic and Pessimistic Updates
+173. What is an optimistic update?
+174. What is a pessimistic update?
+175. What is the difference between optimistic and pessimistic updates?
+176. How would you implement optimistic updates using RTK Query?
+177. What is rollback in Redux?
+178. What happens when an optimistic update fails?
+179. What is the purpose of onQueryStarted()?
+180. What is updateQueryData()?
+181. What is the difference between updateQueryData() and upsertQueryData()?
+182. How would you handle multiple simultaneous optimistic updates?
+183. What happens if rolling back one failed request overwrites another successful update?
+184. How would you synchronize optimistic updates with incoming WebSocket events?
+185. How would you handle a backend response containing different values from the optimistic update?
+186. When should you invalidate and refetch data instead of performing a rollback?
+187. Why are pessimistic updates generally preferable for critical financial or business operations?
+188. How would you handle a network timeout when the backend may have already committed the operation?
+14. Redux Performance Optimization
+189. What causes unnecessary Redux-driven React re-renders?
+190. How does useSelector() determine whether a component should re-render?
+191. What happens when a component subscribes to the entire Redux store?
+192. What is shallowEqual?
+193. What is selectFromResult in RTK Query?
+194. How would you optimize Redux when displaying 100,000 table rows?
+195. What is list virtualization?
+196. What is batching in Redux and React?
+197. How would you handle thousands of Redux actions per second?
+198. How would you optimize frequently changing sensor data?
+199. How would you measure Redux performance using browser developer tools?
+200. What is Redux DevTools, and how does time-travel debugging work?
+201. Can Redux DevTools increase memory consumption?
+202. How would you investigate a memory leak in a Redux application?
+203. What is the difference between debouncing, throttling and batching?
+204. How would you decide which Redux state should be removed from memory?
+15. Redux and WebSocket Integration
+205. How would you integrate WebSockets with Redux?
+206. Where should the actual WebSocket connection instance be maintained?
+207. Why should you avoid storing WebSocket instances in Redux?
+208. How would you dispatch Redux actions when receiving WebSocket messages?
+209. How would you combine REST API data with WebSocket updates?
+210. What is onCacheEntryAdded() in RTK Query?
+211. How would you update the RTK Query cache using incoming WebSocket events?
+212. How would you handle duplicate WebSocket messages?
+213. How would you handle out-of-order messages?
+214. How would you synchronize Redux state after a WebSocket reconnection?
+215. How would you identify and recover missing WebSocket events?
+216. How would you handle high-frequency WebSocket messages without freezing the UI?
+217. How would you synchronize Redux state across multiple browser tabs?
+218. How would you handle WebSocket connection cleanup during logout?
+219. How would you prevent unauthorized WebSocket events from being displayed or applied?
+16. Redux Security
+220. Is storing JWT tokens in Redux secure?
+221. What are the risks of storing authentication tokens in Redux Persist?
+222. Can Redux data be accessed through browser developer tools?
+223. How would you prevent sensitive information from appearing in Redux DevTools?
+224. Can Redux enforce application authorization securely?
+225. How would you prevent one user's cached data from being displayed to another user?
+226. How would you clear Redux state when authentication expires?
+227. How would you synchronize logout across multiple browser tabs?
+228. How would you handle concurrent API requests when an access token expires?
+229. How would you prevent multiple simultaneous refresh-token API calls?
+230. What security risks are associated with persisting API response data?
+
+17. Architect-Level Scenario-Based Interview Questions
+These questions are especially important for senior developers, technical leads and solution architects.
+Large-scale architecture
+231. How would you design a Redux architecture for an enterprise application containing 100 modules?
+232. How would you design frontend state management for an application supporting one million users?
+233. How would you separate server state, client state, authentication state and UI state?
+234. How would you migrate a large application from traditional Redux to Redux Toolkit without disrupting existing functionality?
+235. How would you manage shared state across multiple micro-frontends?
+236. How would you design Redux state management for an offline-first application?
+237. How would you design a scalable Redux architecture with role-based and tenant-based data isolation?
+238. How would you decide between Redux Toolkit, Zustand, Context API and TanStack Query?
+Caching and distributed state
+239. How would you design a frontend caching strategy that balances memory usage, API costs and data freshness?
+240. How would you maintain consistency between Redux, IndexedDB, backend Redis and a database?
+241. How would you handle cache invalidation when another user modifies the same backend record?
+242. How would you prevent excessive API requests when thousands of users reconnect simultaneously?
+243. How would you handle conflicts between persisted state and fresh backend data?
+244. How would you design a stale-while-revalidate strategy using RTK Query?
+245. How would you prevent sensitive cached data from leaking between tenants?
+246. How would you design a centralized retry mechanism with exponential backoff and jitter?
+Real-time IoT application — ThinxFresh
+247. ThinxFresh monitors 100,000 trackers. How would you design the frontend Redux state architecture?
+
+248. Each tracker generates temperature, humidity, location and battery updates. How would you process these updates efficiently without re-rendering the entire dashboard?
+
+249. If 10,000 trackers send readings every second, would you dispatch one Redux action per reading or batch the readings? Explain your architectural decision.
+
+250. The Dashboard, Trips, Trackers and Alerts pages require overlapping data. How would you avoid duplicate API requests and duplicate Redux records?
+
+251. A tracker temperature changes from 5°C to 15°C, but the RTK Query cache still contains 5°C. How would you synchronize the data?
+
+252. A WebSocket disconnects for five minutes while thousands of sensor events are generated. How would you recover the correct Redux state?
+
+253. A REST API returns an older tracker reading after Redux has already received a newer WebSocket reading. How would you prevent the stale response from overwriting the latest reading?
+
+254. The application has 10 million historical temperature readings. How would you display charts without storing all readings in Redux?
+
+255. The user navigates between multiple trip pages rapidly. How would you prevent race conditions and unnecessary network requests?
+
+256. Two administrators update the same trip simultaneously. How would you handle conflicting updates?
+
+257. A user force-stops an ongoing trip, but the API request times out. How would you determine whether the trip was actually stopped?
+
+258. A new alert is received through WebSocket. How would you update the alert list, alert count and dashboard KPIs consistently?
+
+259. A user's permissions change while the application is running. How would you update the Redux state and invalidate previously accessible data?
+
+260. ThinxFresh users operate the application on low-memory mobile devices. How would you optimize Redux memory usage, caching and rendering?
+
+Interview preparation priorities
+Topic	Importance
+Redux fundamentals	Essential
+Store and memory management	High
+Redux Toolkit and Slices	Essential
+Middleware	Very high
+Redux Thunk	Very high
+RTK Query	Very high
+Cache Lifecycle Management	Very high
+State Normalization	Very high
+Memoization and Reselect	Very high
+Structural Sharing and Immer	Very high
+Optimistic and Pessimistic Updates	Very high
+Race Conditions	Very high
+WebSocket Integration	Very high
+Performance Optimization	Very high
+Security	Essential
+Enterprise Architecture	Architect level
+
+Total: 260 interview questions.
